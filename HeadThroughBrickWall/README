@@ -1,9 +1,19 @@
-## Quickstart
+# Head Through a Brick Wall
+
+## Gameplay & Objective
+
+You have **5 minutes** on the clock to sprint through three corporate office rooms, shatter the reinforced Boss Wall, and win a first-to-5 match of **Dirty Dova Spikeball**
+## Quick Install & Play (macOS / Linux)
+
+Clone the repository and run the install script:
 
 ```bash
 git clone <your-repo-url>
 cd <your-repo-folder>
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python3 main.py
+chmod +x install.sh
+./install.sh
+
+
+
+
+Vibecoded
